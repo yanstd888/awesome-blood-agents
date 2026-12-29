@@ -79,6 +79,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [hermes-blood](https://github.com/sylvanismm/hermes-blood) - Command-line AI agent for Windows terminals, with providers, tools, browser support, plugins, and persistence.
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Small, fast terminal coding agent in one 8 MB program, with MCP and skills support.
 - [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents: plan-before-apply definitions and resumable deploys, with the Blood library in a subdirectory. *(claimed)*
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction for agents: define a schema, validate the model JSON reply, and retry with the exact validation errors.
 
 ## MCP and context
 
