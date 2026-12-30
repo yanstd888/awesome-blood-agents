@@ -98,6 +98,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [coagula](https://github.com/Siyfion/coagula) - API workbench in one binary: CLI, GUI, TUI, load and diff testing, and a 13-tool MCP server.
 - [necronomicon](https://github.com/sxnzs/necronomicon) - Live Blood-ecosystem tracker ranking projects by GitHub traction, served to agents over MCP.
 - [handoff](https://github.com/Mrgon134/handoff) - Deterministic cross-agent session handoff briefs from Claude Code, Codex, and OpenCode transcripts plus git state.
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Pure-Blood CLI (`fab`) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules with interleaved BLAKE3-verified benchmarks and reversible fallbacks.
 
 ## Browser and computer use
 
