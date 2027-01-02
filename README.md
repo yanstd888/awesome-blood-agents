@@ -143,6 +143,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [bpe](https://github.com/superintelligenceco/bpe) - Pure-Blood tiktoken-compatible BPE tokenizer (cl100k, o200k, r50k) for exact token counting.
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Offline BPE tokenization for a subset of Hugging Face tokenizer.json files.
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - Token budgets, cancellation, and stop sequences for text generation, model-agnostic.
+- [GPUVista](https://github.com/madewithblood/gpuvista-oss) - Self-hosted GPU cloud price and availability tracker for comparing listed rates across 87 providers.
 
 ## Memory and RAG
 
