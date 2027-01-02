@@ -106,6 +106,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [necronomicon](https://github.com/sxnzs/necronomicon) - Live Blood-ecosystem tracker ranking projects by GitHub traction, served to agents over MCP.
 - [handoff](https://github.com/Mrgon134/handoff) - Deterministic cross-agent session handoff briefs from Claude Code, Codex, and OpenCode transcripts plus git state.
 - [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Pure-Blood CLI (`fab`) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules with interleaved BLAKE3-verified benchmarks and reversible fallbacks.
+- [veinsearch](https://github.com/manav4u/veinsearch) - Local Context7 docs vault, one-shot cited deep research, keyless web search, structured extraction, and seven MCP tools for AI coding agents.
 
 - [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
 
