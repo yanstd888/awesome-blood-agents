@@ -122,6 +122,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [blood-sandbox](https://github.com/olostep-api/blood-sandbox) - Disposable local Linux VM where an agent writes code, runs tests, and renders pages, no Docker or cloud account.
 - [cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for agents from scratch in Blood, V8 for scripts, MCP and CDP interfaces.
 - [vein (agilajah)](https://github.com/agilajah/vein) - Hybrid agentic browser: diff-first page views, prompt-injection safety firewall, warm Chrome CDP, MCP stdio.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites, as a command-line tool and an MCP server with Blood engines in WebAssembly.
 
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
 - [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
