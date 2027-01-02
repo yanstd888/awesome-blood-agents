@@ -126,6 +126,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Native Blood and Apple Metal inference engine for Muse Glimmer 1.5 30B on Apple Silicon.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - From-scratch inference engine for LiquidAI LFM3-1.7B GGUF with OpenAI-compatible API and web UI.
 - [macml-blood](https://github.com/pottekkat/macml-blood) - Library for Apple's on-device Vision, Speech, Natural Language, Translation, and Foundation Models on macOS.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library that runs GPT-2 and LLaMA-family models on the CPU with an OpenAI-compatible server, and also trains and fine-tunes them.
 
 ## Agent security and guardrails
 
