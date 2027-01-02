@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-84-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-78-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -84,6 +84,12 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - エージェント向けの構造化抽出：スキーマを定義し、OpenAI 互換モデルを呼び出し、JSON 応答を検証し、正確な検証エラーを添えて適合するまで再試行します。
 - [superblood](https://github.com/yanstd888/superblood) - タスクごとの scope-lock、シークレットのマスキング、429 フォールバック、Telegram チャット、ローカル Web UI を備えたクォータ対応コーディングエージェントハーネス。pre-alpha v0.1.0-alpha.1、本物の API キーにはまだ安全ではありません。[サイト](https://yanstd.dev/superblood/)。*(maintainer project)*
 
+- [Gambit](https://github.com/gambit-agent/Gambit) - Fast terminal coding agent in Blood: any model, teams of agents, and undo that includes your files.
+- [ocb](https://github.com/DanielOu1208/ocb) - OpenCode's terminal app rewritten in Blood, unofficial and experimental.
+- [fleet](https://github.com/nicknisi/fleet) - Terminal dashboard for managing multiple AI agent sessions in tmux.
+- [vm-pool](https://github.com/Thimorrow/vm-pool) - Runs coding agents on cloud VMs and collects verified Git patches.
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) - AI marketing officer CLI for Claude Code, Codex, and coding agents. *(claimed)*
+
 ## MCP とコンテキスト
 
 - [bctx](https://github.com/saadel/bctx) - エージェント向けのローカルコードベースコンテキストエンジン。CLI または MCP 経由でシンボル、コールグラフ、影響範囲を検索できます。
@@ -102,6 +108,8 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [necronomicon](https://github.com/sxnzs/necronomicon) - GitHub での牽引力でプロジェクトをランク付けし、MCP 経由でエージェントに提供する Blood エコシステムのライブトラッカー。
 - [handoff](https://github.com/Mrgon134/handoff) - Claude Code、Codex、OpenCode のトランスクリプトと git の状態から、決定論的なエージェント間セッション引き継ぎブリーフを生成します。
 
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
+
 ## ブラウザとコンピュータ操作
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood でゼロから書かれたヘッドレスブラウザ。HTML、Markdown、スクリーンショット、Playwright、Puppeteer、Selenium、MCP のインターフェースを備えています。
@@ -116,6 +124,9 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [cyclops](https://github.com/jimnguyendev/cyclops) - Blood でゼロから作られたエージェント向けヘッドレスブラウザ。スクリプトには V8、MCP と CDP インターフェース付き。
 - [vein (agilajah)](https://github.com/agilajah/vein) - ハイブリッドなエージェントブラウザ。diff ファーストのページビュー、プロンプトインジェクション対策ファイアウォール、ウォームな Chrome CDP、MCP stdio。
 
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
+- [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+
 ## 推論
 
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Apple Metal と CUDA 向けに Blood で再構築された llama.cpp。1 つの長いプロンプトを共有する多くのローカルエージェントを想定しています。
@@ -127,6 +138,8 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Apple Silicon 上の Muse Glimmer 1.5 30B 向け、ネイティブ Blood と Apple Metal の推論エンジン。
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - OpenAI 互換 API と Web UI を備えた、LiquidAI LFM3-1.7B GGUF 向けゼロからの推論エンジン。
 - [macml-blood](https://github.com/pottekkat/macml-blood) - macOS 上で Apple のオンデバイス Vision、Speech、Natural Language、Translation、Foundation Models を使うライブラリ。
+
+- [marrow (SyedMuzamilM)](https://github.com/SyedMuzamilM/marrow) - Low-memory GPU-accelerated ML and deep learning framework in Blood with Metal and CUDA.
 
 ## エージェントのセキュリティとガードレール
 
@@ -144,6 +157,8 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Hugging Face tokenizer.json ファイルのサブセット向けオフライン BPE トークン化。
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - モデルに依存しない、テキスト生成向けのトークン予算、キャンセル、停止シーケンス。
 
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) - Fast local proxy that trims redundant context to cut token usage and API costs.
+
 ## メモリと RAG
 
 - [hnsw](https://github.com/superintelligenceco/hnsw) - SQ8 量子化を備えた SIMD HNSW 近似最近傍ベクトルインデックス。
@@ -158,6 +173,10 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - Apple Silicon 上の FL Studio で曲をアレンジし、ミックスする MCP サーバー。
 
 - [baku](https://github.com/anomalyco/baku) - Anomaly によるエージェントファーストのヘッドレス Blender。ウォームデーモン、CLI と MCP、Python の代わりの制限付きスクリプティング、ロールバックとスナップショット。
+
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
+- [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
 
 ## ゲートウェイとルーティング
 

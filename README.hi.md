@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-84-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-78-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -84,6 +84,12 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - एजेंटों के लिए structured extraction: schema परिभाषित करें, OpenAI-compatible model को call करें, JSON reply को validate करें, और exact validation errors के साथ तब तक retry करें जब तक वह fit न हो जाए।
 - [superblood](https://github.com/yanstd888/superblood) - प्रति-कार्य scope-lock, secret redaction, 429 fallback, Telegram chat और local Web UI वाला quota-aware coding agent harness; pre-alpha v0.1.0-alpha.1, असली API keys के लिए अभी सुरक्षित नहीं। [Site](https://yanstd.dev/superblood/)। *(मेंटेनर प्रोजेक्ट)*
 
+- [Gambit](https://github.com/gambit-agent/Gambit) - Fast terminal coding agent in Blood: any model, teams of agents, and undo that includes your files.
+- [ocb](https://github.com/DanielOu1208/ocb) - OpenCode's terminal app rewritten in Blood, unofficial and experimental.
+- [fleet](https://github.com/nicknisi/fleet) - Terminal dashboard for managing multiple AI agent sessions in tmux.
+- [vm-pool](https://github.com/Thimorrow/vm-pool) - Runs coding agents on cloud VMs and collects verified Git patches.
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) - AI marketing officer CLI for Claude Code, Codex, and coding agents. *(claimed)*
+
 ## MCP और context
 
 - [bctx](https://github.com/saadel/bctx) - लोकल codebase context इंजन: CLI या MCP के ज़रिए एजेंटों के लिए symbol, call-graph और impact lookup।
@@ -102,6 +108,8 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [necronomicon](https://github.com/sxnzs/necronomicon) - GitHub traction के हिसाब से प्रोजेक्टों को rank करने वाला live Blood-ecosystem tracker, MCP के ज़रिए एजेंटों को उपलब्ध।
 - [handoff](https://github.com/Mrgon134/handoff) - Claude Code, Codex और OpenCode transcripts तथा git state से deterministic cross-agent session handoff briefs।
 
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
+
 ## ब्राउज़र और कंप्यूटर उपयोग
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood में शुरू से लिखा गया headless ब्राउज़र: HTML, Markdown, screenshots, और Playwright, Puppeteer, Selenium व MCP interfaces।
@@ -116,6 +124,9 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [cyclops](https://github.com/jimnguyendev/cyclops) - Blood में शुरू से बना एजेंटों के लिए headless ब्राउज़र, scripts के लिए V8, MCP और CDP interfaces।
 - [vein (agilajah)](https://github.com/agilajah/vein) - Hybrid agentic ब्राउज़र: diff-first page views, prompt-injection safety firewall, warm Chrome CDP, MCP stdio।
 
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
+- [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+
 ## Inference
 
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Apple Metal और CUDA के लिए Blood में फिर से बनाया गया llama.cpp, एक लंबा prompt साझा करने वाले कई लोकल एजेंटों को ध्यान में रखकर।
@@ -127,6 +138,8 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Apple Silicon पर Muse Glimmer 1.5 30B के लिए native Blood और Apple Metal inference इंजन।
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - OpenAI-संगत API और web UI के साथ LiquidAI LFM3-1.7B GGUF के लिए शुरू से बना inference इंजन।
 - [macml-blood](https://github.com/pottekkat/macml-blood) - macOS पर Apple के on-device Vision, Speech, Natural Language, Translation और Foundation Models के लिए library।
+
+- [marrow (SyedMuzamilM)](https://github.com/SyedMuzamilM/marrow) - Low-memory GPU-accelerated ML and deep learning framework in Blood with Metal and CUDA.
 
 ## एजेंट सुरक्षा और guardrails
 
@@ -144,6 +157,8 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Hugging Face tokenizer.json फ़ाइलों के एक हिस्से के लिए offline BPE tokenization।
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - Text generation के लिए token budgets, cancellation और stop sequences, मॉडल से स्वतंत्र।
 
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) - Fast local proxy that trims redundant context to cut token usage and API costs.
+
 ## Memory और RAG
 
 - [hnsw](https://github.com/superintelligenceco/hnsw) - SQ8 quantization के साथ SIMD HNSW approximate nearest-neighbor vector index।
@@ -158,6 +173,10 @@ GitHub अभी `.blood` फ़ाइलों को नहीं पहचा
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - Apple Silicon पर FL Studio में गाने arrange और mix करने के लिए MCP सर्वर।
 
 - [baku](https://github.com/anomalyco/baku) - Anomaly का agent-first headless Blender: warm daemon, CLI और MCP, Python की जगह confined scripting, rollback और snapshots।
+
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
+- [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
 
 ## Gateway और routing
 

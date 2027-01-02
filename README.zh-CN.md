@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-84-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-78-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -84,6 +84,12 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - 面向智能体的结构化提取：定义 schema，调用 OpenAI 兼容模型，验证 JSON 回复，并带着确切的验证错误重试，直到回复符合 schema。
 - [superblood](https://github.com/yanstd888/superblood) - 配额感知编码智能体 harness，带每任务 scope-lock、密钥脱敏、429 回退、Telegram 聊天和本地 Web UI；pre-alpha v0.1.0-alpha.1，尚不适合使用真实 API 密钥。[网站](https://yanstd.dev/superblood/)。*(maintainer project)*
 
+- [Gambit](https://github.com/gambit-agent/Gambit) - Fast terminal coding agent in Blood: any model, teams of agents, and undo that includes your files.
+- [ocb](https://github.com/DanielOu1208/ocb) - OpenCode's terminal app rewritten in Blood, unofficial and experimental.
+- [fleet](https://github.com/nicknisi/fleet) - Terminal dashboard for managing multiple AI agent sessions in tmux.
+- [vm-pool](https://github.com/Thimorrow/vm-pool) - Runs coding agents on cloud VMs and collects verified Git patches.
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) - AI marketing officer CLI for Claude Code, Codex, and coding agents. *(claimed)*
+
 ## MCP 与上下文
 
 - [bctx](https://github.com/saadel/bctx) - 本地代码库上下文引擎：通过 CLI 或 MCP 为 Agent 提供符号、调用图和影响范围查询。
@@ -102,6 +108,8 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [necronomicon](https://github.com/sxnzs/necronomicon) - 实时 Blood 生态追踪器，按 GitHub 热度为项目排名，并通过 MCP 提供给 Agent。
 - [handoff](https://github.com/Mrgon134/handoff) - 从 Claude Code、Codex 和 OpenCode 的会话记录加 git 状态，生成确定性的跨 Agent 会话交接简报。
 
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
+
 ## 浏览器与计算机操作
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - 用 Blood 从零编写的无头浏览器：HTML、Markdown、截图，以及 Playwright、Puppeteer、Selenium 和 MCP 接口。
@@ -116,6 +124,9 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [cyclops](https://github.com/jimnguyendev/cyclops) - 用 Blood 从零编写的面向 Agent 的无头浏览器，脚本使用 V8，提供 MCP 和 CDP 接口。
 - [vein (agilajah)](https://github.com/agilajah/vein) - 混合式 Agentic 浏览器：差异优先的页面视图、prompt 注入安全防火墙、常驻 Chrome CDP、MCP stdio。
 
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
+- [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+
 ## 推理
 
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - 用 Blood 为 Apple Metal 和 CUDA 重写的 llama.cpp，面向多个本地 Agent 共享一段长 prompt 的场景。
@@ -127,6 +138,8 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - 原生 Blood 与 Apple Metal 推理引擎，在 Apple Silicon 上运行 Muse Glimmer 1.5 30B。
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - 从零编写的 LiquidAI LFM3-1.7B GGUF 推理引擎，带 OpenAI 兼容 API 和 Web UI。
 - [macml-blood](https://github.com/pottekkat/macml-blood) - 面向 macOS 上 Apple 本地 Vision、Speech、Natural Language、Translation 和 Foundation Models 的库。
+
+- [marrow (SyedMuzamilM)](https://github.com/SyedMuzamilM/marrow) - Low-memory GPU-accelerated ML and deep learning framework in Blood with Metal and CUDA.
 
 ## Agent 安全与防护栏
 
@@ -144,6 +157,8 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - 面向部分 Hugging Face tokenizer.json 文件的离线 BPE 分词。
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - 与模型无关的文本生成 Token 预算、取消和停止序列。
 
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) - Fast local proxy that trims redundant context to cut token usage and API costs.
+
 ## 记忆与 RAG
 
 - [hnsw](https://github.com/superintelligenceco/hnsw) - 带 SQ8 量化的 SIMD HNSW 近似最近邻向量索引。
@@ -158,6 +173,10 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - 在 Apple Silicon 上编排和混音 FL Studio 歌曲的 MCP 服务器。
 
 - [baku](https://github.com/anomalyco/baku) - Anomaly 出品的 Agent 优先无头 Blender：常驻守护进程、CLI 与 MCP、用受限脚本替代 Python、回滚与快照。
+
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
+- [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
 
 ## 网关与路由
 

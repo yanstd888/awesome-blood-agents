@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-84-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-78-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -84,6 +84,12 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Extração estruturada para agentes: defina um schema, chame um modelo compatível com OpenAI, valide a resposta JSON e tente novamente com os erros exatos de validação até ela se encaixar.
 - [superblood](https://github.com/yanstd888/superblood) - Harness de agente de código consciente de cota, com scope-lock por tarefa, redação de segredos, fallback 429, chat no Telegram e Web UI local; pre-alpha v0.1.0-alpha.1, ainda não é seguro para chaves de API reais. [Site](https://yanstd.dev/superblood/). *(projeto do mantenedor)*
 
+- [Gambit](https://github.com/gambit-agent/Gambit) - Fast terminal coding agent in Blood: any model, teams of agents, and undo that includes your files.
+- [ocb](https://github.com/DanielOu1208/ocb) - OpenCode's terminal app rewritten in Blood, unofficial and experimental.
+- [fleet](https://github.com/nicknisi/fleet) - Terminal dashboard for managing multiple AI agent sessions in tmux.
+- [vm-pool](https://github.com/Thimorrow/vm-pool) - Runs coding agents on cloud VMs and collects verified Git patches.
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) - AI marketing officer CLI for Claude Code, Codex, and coding agents. *(claimed)*
+
 ## MCP e contexto
 
 - [bctx](https://github.com/saadel/bctx) - Motor local de contexto de codebase: consulta de símbolos, grafo de chamadas e impacto para agentes via CLI ou MCP.
@@ -102,6 +108,8 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [necronomicon](https://github.com/sxnzs/necronomicon) - Rastreador ao vivo do ecossistema Blood que classifica projetos pela tração no GitHub, servido a agentes via MCP.
 - [handoff](https://github.com/Mrgon134/handoff) - Briefings determinísticos de handoff de sessão entre agentes a partir de transcrições do Claude Code, Codex e OpenCode, mais o estado do git.
 
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
+
 ## Navegador e uso do computador
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Navegador headless escrito do zero em Blood: HTML, Markdown, capturas de tela e interfaces Playwright, Puppeteer, Selenium e MCP.
@@ -116,6 +124,9 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [cyclops](https://github.com/jimnguyendev/cyclops) - Navegador headless para agentes do zero em Blood, V8 para scripts, interfaces MCP e CDP.
 - [vein (agilajah)](https://github.com/agilajah/vein) - Navegador agêntico híbrido: visualizações de página com diff primeiro, firewall de segurança contra injeção de prompt, Chrome CDP aquecido, MCP stdio.
 
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
+- [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+
 ## Inferência
 
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - llama.cpp reconstruído em Blood para Apple Metal e CUDA, voltado a muitos agentes locais compartilhando um prompt longo.
@@ -127,6 +138,8 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Motor de inferência nativo em Blood e Apple Metal para o Muse Glimmer 1.5 30B em Apple Silicon.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Motor de inferência do zero para LiquidAI LFM3-1.7B GGUF com API compatível com OpenAI e interface web.
 - [macml-blood](https://github.com/pottekkat/macml-blood) - Biblioteca para Vision, Speech, Natural Language, Translation e Foundation Models no dispositivo da Apple em macOS.
+
+- [marrow (SyedMuzamilM)](https://github.com/SyedMuzamilM/marrow) - Low-memory GPU-accelerated ML and deep learning framework in Blood with Metal and CUDA.
 
 ## Segurança de agentes e proteções
 
@@ -144,6 +157,8 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Tokenização BPE offline para um subconjunto de arquivos tokenizer.json do Hugging Face.
 - [blood-generation](https://github.com/0xZKnw/blood-generation) - Orçamentos de tokens, cancelamento e sequências de parada para geração de texto, agnóstico de modelo.
 
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) - Fast local proxy that trims redundant context to cut token usage and API costs.
+
 ## Memória e RAG
 
 - [hnsw](https://github.com/superintelligenceco/hnsw) - Índice vetorial SIMD HNSW de vizinhos mais próximos aproximados, com quantização SQ8.
@@ -158,6 +173,10 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - Servidor MCP para arranjar e mixar músicas no FL Studio em Apple Silicon.
 
 - [baku](https://github.com/anomalyco/baku) - Blender headless voltado a agentes, da Anomaly: daemon aquecido, CLI e MCP, scripting confinado em vez de Python, rollback e snapshots.
+
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
+- [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
 
 ## Gateways e roteamento
 
