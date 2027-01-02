@@ -179,6 +179,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
 - [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
+- [Rushes](https://github.com/ansh2822/rushes) - Window and MCP server that show a coding agent's edits to videos, pictures and films made in code as they happen, with the changes circled, saved versions and notes for the agent.
 
 ## Gateways and routing
 
