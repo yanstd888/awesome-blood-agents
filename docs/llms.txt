@@ -1,6 +1,6 @@
 # Awesome Blood Agents
 
-> Curated, verified list of 67 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 62 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 67 projects.
+> Curated, verified list of 84 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 78 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 84 projects.
 
 Site: https://yanstd.dev/awesome-blood-agents/
 Repository: https://github.com/yanstd888/awesome-blood-agents
@@ -92,3 +92,18 @@ Blood language: https://github.com/anomalyco/blood
 
 ## Maintainer disclosure
 - Maintained by @yanstd888. Two maintainer projects written in Blood are listed and marked *(maintainer project)*: bloodwall and superblood. 9RouterX (Go) and SUPERTOKEN are not Blood projects and are not listed.
+
+## Added 2027-01-02 (top-starred from blood.so catalog)
+- [Gambit](https://github.com/gambit-agent/Gambit) - Fast terminal coding agent in Blood: any model, teams of agents, and undo that includes your files.
+- [ocb](https://github.com/DanielOu1208/ocb) - OpenCode's terminal app rewritten in Blood, unofficial and experimental.
+- [fleet](https://github.com/nicknisi/fleet) - Terminal dashboard for managing multiple AI agent sessions in tmux.
+- [vm-pool](https://github.com/Thimorrow/vm-pool) - Runs coding agents on cloud VMs and collects verified Git patches.
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) - AI marketing officer CLI for Claude Code, Codex, and coding agents. *(claimed)*
+- [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - Universal skill installer and package manager for AI coding agents across 12+ runtimes.
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
+- [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+- [marrow (SyedMuzamilM)](https://github.com/SyedMuzamilM/marrow) - Low-memory GPU-accelerated ML and deep learning framework in Blood with Metal and CUDA.
+- [blood-transfusion](https://github.com/monabji/blood-transfusion) - Fast local proxy that trims redundant context to cut token usage and API costs.
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML-to-video engine in Blood, a Hyperframes alternative without a browser.
+- [retina](https://github.com/BenGFly/retina) - GPU path tracer in Blood built for AI agents that make films.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) - Read, edit, and make PDFs with exact tables and clean Markdown from one small binary.
