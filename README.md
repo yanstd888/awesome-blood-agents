@@ -125,6 +125,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - Remote desktop reimagined in Blood: 1.2 MB single binary, tiny RAM footprint, dirty-tile codec.
 - [bloodstream](https://github.com/fayazara/bloodstream) - See and control your Mac from any browser on your home network, written in Blood.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites, as a command-line tool and an MCP server with Blood engines in WebAssembly.
 
 ## Inference
 
