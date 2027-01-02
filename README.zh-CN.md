@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -82,6 +82,7 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - 小巧快速的终端编码 Agent，单个 8 MB 程序，支持 MCP 和 skill。
 - [thermite](https://github.com/anomalyco/thermite) - 面向 Agent 的基础设施即代码：先计划后应用的定义与可恢复部署，Blood 库位于子目录中。*(claimed)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - 面向智能体的结构化提取：定义 schema，调用 OpenAI 兼容模型，验证 JSON 回复，并带着确切的验证错误重试，直到回复符合 schema。
+- [superblood](https://github.com/yanstd888/superblood) - 配额感知编码智能体 harness，带每任务 scope-lock、密钥脱敏、429 回退、Telegram 聊天和本地 Web UI；pre-alpha v0.1.0-alpha.1，尚不适合使用真实 API 密钥。[网站](https://yanstd.dev/superblood/)。*(maintainer project)*
 
 ## MCP 与上下文
 
@@ -182,7 +183,7 @@ GitHub 目前还不识别 `.blood` 文件，所以仓库的语言标签在这里
 
 ## 维护者披露
 
-这份清单由 [@yanstd888](https://github.com/yanstd888) 维护，他还开发了 [9RouterX](https://github.com/yanstd888/9routerx)（用 Go 编写的 LLM 网关）和 [SUPERTOKEN](https://supertoken.id)。两者都不是 Blood 项目，所以不在此列出。清单中有一个用 Blood 编写的维护者项目：[bloodwall](https://github.com/yanstd888/bloodwall)，在 Agent 安全与防护栏的条目中标有 *(maintainer project)*。
+这份清单由 [@yanstd888](https://github.com/yanstd888) 维护，他还开发了 [9RouterX](https://github.com/yanstd888/9routerx)（用 Go 编写的 LLM 网关）和 [SUPERTOKEN](https://supertoken.id)。两者都不是 Blood 项目，所以不在此列出。清单中有两个用 Blood 编写的维护者项目：Agent 安全与防护栏中的 [bloodwall](https://github.com/yanstd888/bloodwall) 和编码智能体与框架中的 [superblood](https://github.com/yanstd888/superblood)，各自在条目中标有 *(maintainer project)*。
 
 ## 许可证
 

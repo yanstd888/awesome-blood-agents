@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -82,6 +82,7 @@ Estrelas e atividade mudam todos os dias em um ecossistema tão jovem, por isso 
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Agente de programação pequeno e rápido para terminal em um único programa de 8 MB, com suporte a MCP e skills.
 - [thermite](https://github.com/anomalyco/thermite) - Infraestrutura como código para agentes: definições com plano antes da aplicação e deploys retomáveis, com a biblioteca Blood em um subdiretório. *(declarado)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Extração estruturada para agentes: defina um schema, chame um modelo compatível com OpenAI, valide a resposta JSON e tente novamente com os erros exatos de validação até ela se encaixar.
+- [superblood](https://github.com/yanstd888/superblood) - Harness de agente de código consciente de cota, com scope-lock por tarefa, redação de segredos, fallback 429, chat no Telegram e Web UI local; pre-alpha v0.1.0-alpha.1, ainda não é seguro para chaves de API reais. [Site](https://yanstd.dev/superblood/). *(projeto do mantenedor)*
 
 ## MCP e contexto
 
@@ -182,7 +183,7 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). Versão curta: o projeto deve ser infra
 
 ## Divulgação do mantenedor
 
-Esta lista é mantida por [@yanstd888](https://github.com/yanstd888), que também constrói o [9RouterX](https://github.com/yanstd888/9routerx), um gateway de LLM escrito em Go, e o [SUPERTOKEN](https://supertoken.id). Nenhum dos dois é um projeto em Blood, por isso nenhum está listado aqui. Um projeto do mantenedor escrito em Blood está listado: [bloodwall](https://github.com/yanstd888/bloodwall), marcado como *(projeto do mantenedor)* em sua entrada em Segurança de agentes e proteções.
+Esta lista é mantida por [@yanstd888](https://github.com/yanstd888), que também constrói o [9RouterX](https://github.com/yanstd888/9routerx), um gateway de LLM escrito em Go, e o [SUPERTOKEN](https://supertoken.id). Nenhum dos dois é um projeto em Blood, por isso nenhum está listado aqui. Dois projetos do mantenedor escritos em Blood estão listados: [bloodwall](https://github.com/yanstd888/bloodwall) em Segurança de agentes e proteções e [superblood](https://github.com/yanstd888/superblood) em Agentes de código e frameworks, cada um marcado como *(projeto do mantenedor)* em sua entrada.
 
 ## Licença
 

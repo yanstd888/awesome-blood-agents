@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -82,6 +82,7 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - MCP とスキルをサポートする、8 MB の単一プログラムによる小型高速ターミナルコーディングエージェント。
 - [thermite](https://github.com/anomalyco/thermite) - エージェント向け Infrastructure as Code。適用前計画の定義と再開可能なデプロイ。Blood ライブラリはサブディレクトリにあります。*(claimed)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - エージェント向けの構造化抽出：スキーマを定義し、OpenAI 互換モデルを呼び出し、JSON 応答を検証し、正確な検証エラーを添えて適合するまで再試行します。
+- [superblood](https://github.com/yanstd888/superblood) - タスクごとの scope-lock、シークレットのマスキング、429 フォールバック、Telegram チャット、ローカル Web UI を備えたクォータ対応コーディングエージェントハーネス。pre-alpha v0.1.0-alpha.1、本物の API キーにはまだ安全ではありません。[サイト](https://yanstd.dev/superblood/)。*(maintainer project)*
 
 ## MCP とコンテキスト
 
@@ -182,7 +183,7 @@ GitHub はまだ `.blood` ファイルを認識しないため、リポジトリ
 
 ## メンテナの開示
 
-このリストは [@yanstd888](https://github.com/yanstd888) が維持しています。彼は Go で書かれた LLM ゲートウェイ [9RouterX](https://github.com/yanstd888/9routerx) と [SUPERTOKEN](https://supertoken.id) も構築しています。どちらも Blood プロジェクトではないため、ここには載せていません。Blood で書かれたメンテナのプロジェクトは 1 つ載っています。[bloodwall](https://github.com/yanstd888/bloodwall) で、エージェントのセキュリティとガードレールのエントリに *(maintainer project)* と明記されています。
+このリストは [@yanstd888](https://github.com/yanstd888) が維持しています。彼は Go で書かれた LLM ゲートウェイ [9RouterX](https://github.com/yanstd888/9routerx) と [SUPERTOKEN](https://supertoken.id) も構築しています。どちらも Blood プロジェクトではないため、ここには載せていません。Blood で書かれたメンテナのプロジェクトは 2 つ載っています。エージェントのセキュリティとガードレールの [bloodwall](https://github.com/yanstd888/bloodwall) と、コーディングエージェントとフレームワークの [superblood](https://github.com/yanstd888/superblood) で、それぞれのエントリに *(maintainer project)* と明記されています。
 
 ## ライセンス
 

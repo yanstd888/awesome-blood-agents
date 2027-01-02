@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -83,6 +83,7 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Agen coding terminal kecil dan cepat dalam satu program 8 MB, dengan dukungan MCP dan skill.
 - [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code untuk agen: definisi plan-before-apply dan deploy yang bisa dilanjutkan, dengan library Blood di subdirektori. *(diklaim)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Ekstraksi terstruktur untuk agen: tentukan schema, panggil model yang kompatibel dengan OpenAI, validasi balasan JSON, dan coba lagi dengan error validasi yang tepat sampai sesuai.
+- [superblood](https://github.com/yanstd888/superblood) - Harness agen coding sadar kuota dengan scope-lock per tugas, redaksi secret, fallback 429, chat Telegram, dan Web UI lokal; pre-alpha v0.1.0-alpha.1, belum aman untuk API key asli. [Situs](https://yanstd.dev/superblood/). *(proyek maintainer)*
 
 ## MCP dan konteks
 
@@ -189,7 +190,7 @@ Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Versi singkatnya: proyek harus berupa 
 
 ## Pengungkapan maintainer
 
-Daftar ini dikelola oleh [@yanstd888](https://github.com/yanstd888), yang juga membangun [9RouterX](https://github.com/yanstd888/9routerx), gateway LLM yang ditulis dengan Go, dan [SUPERTOKEN](https://supertoken.id). Keduanya bukan proyek Blood, jadi tidak terdaftar di sini. Satu proyek maintainer yang ditulis dengan Blood terdaftar: [bloodwall](https://github.com/yanstd888/bloodwall), ditandai *(proyek maintainer)* pada entrinya di Keamanan agen dan guardrail.
+Daftar ini dikelola oleh [@yanstd888](https://github.com/yanstd888), yang juga membangun [9RouterX](https://github.com/yanstd888/9routerx), gateway LLM yang ditulis dengan Go, dan [SUPERTOKEN](https://supertoken.id). Keduanya bukan proyek Blood, jadi tidak terdaftar di sini. Dua proyek maintainer yang ditulis dengan Blood terdaftar: [bloodwall](https://github.com/yanstd888/bloodwall) di Keamanan agen dan guardrail dan [superblood](https://github.com/yanstd888/superblood) di Agen coding dan framework, masing-masing ditandai *(proyek maintainer)* pada entrinya.
 
 ## Lisensi
 

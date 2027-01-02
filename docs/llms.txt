@@ -1,13 +1,13 @@
 # Awesome Blood Agents
 
-> Curated, verified list of 66 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 61 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 66 projects.
+> Curated, verified list of 67 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 62 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28. Entries expanded from 36 to 67 projects.
 
 Site: https://yanstd.dev/awesome-blood-agents/
 Repository: https://github.com/yanstd888/awesome-blood-agents
 Blood language: https://github.com/anomalyco/blood
 
 ## Categories
-- Coding agents and frameworks: 15 projects
+- Coding agents and frameworks: 16 projects
 - MCP and context: 14 projects
 - Browser and computer use: 10 projects
 - Inference: 8 projects
@@ -37,6 +37,7 @@ Blood language: https://github.com/anomalyco/blood
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein): Small, fast terminal coding agent in one 8 MB program, with MCP and skills support.
 - [thermite](https://github.com/anomalyco/thermite): Infrastructure as code for agents: plan-before-apply definitions and resumable deploys, with the Blood library in a subdirectory. *(claimed)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor): Structured extraction for agents: define a schema, call an OpenAI-compatible model, validate the JSON reply, and retry with the exact validation errors until it fits.
+- [superblood](https://github.com/yanstd888/superblood): Quota-aware coding agent harness with per-task scope-lock, secret redaction, 429 fallback, Telegram chat, and a local Web UI; pre-alpha v0.1.0-alpha.1, not yet safe for real API keys. Site: https://yanstd.dev/superblood/. *(maintainer project)*
 - [bctx](https://github.com/saadel/bctx): Local codebase context engine: symbol, call-graph, and impact lookup for agents via CLI or MCP.
 - [blood-mcp (jamesward)](https://github.com/jamesward/blood-mcp): MCP servers and clients over stdio and HTTP, with Tasks, Skills, MCP Apps, and authorization.
 - [blood-mcp (ericfode)](https://github.com/ericfode/blood-mcp): MCP servers and clients over HTTP, with input schemas derived from Blood types.
@@ -88,3 +89,6 @@ Blood language: https://github.com/anomalyco/blood
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk): Unofficial OpenRouter SDK for Blood: chat, streaming, embeddings, images, audio.
 - [type-o](https://github.com/oorestisime/type-o): One typed interface to call AI models from several providers, with tools.
 - [bloodrouter](https://github.com/Wiliyantoro/bloodrouter): LLM gateway/router server in Blood: OpenAI-compatible chat completions with SSE streaming passthrough, multi-upstream config routing, and per-key budget/usage accounting.
+
+## Maintainer disclosure
+- Maintained by @yanstd888. Two maintainer projects written in Blood are listed and marked *(maintainer project)*: bloodwall and superblood. 9RouterX (Go) and SUPERTOKEN are not Blood projects and are not listed.

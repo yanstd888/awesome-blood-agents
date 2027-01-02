@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-66-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-61-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-67-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-62-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -80,6 +80,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Small, fast terminal coding agent in one 8 MB program, with MCP and skills support.
 - [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents: plan-before-apply definitions and resumable deploys, with the Blood library in a subdirectory. *(claimed)*
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction for agents: define a schema, call an OpenAI-compatible model, validate the JSON reply, and retry with the exact validation errors until it fits.
+- [superblood](https://github.com/yanstd888/superblood) - Quota-aware coding agent harness with per-task scope-lock, secret redaction, 429 fallback, Telegram chat, and a local Web UI; pre-alpha v0.1.0-alpha.1, not yet safe for real API keys. [Site](https://yanstd.dev/superblood/). *(maintainer project)*
 
 ## MCP and context
 
@@ -180,7 +181,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: the project must be agent
 
 ## Maintainer disclosure
 
-This list is maintained by [@yanstd888](https://github.com/yanstd888), who also builds [9RouterX](https://github.com/yanstd888/9routerx), an LLM gateway written in Go, and [SUPERTOKEN](https://supertoken.id). Neither is a Blood project, so neither is listed here. One maintainer project written in Blood is listed: [bloodwall](https://github.com/yanstd888/bloodwall), marked *(maintainer project)* in its entry under Agent security and guardrails.
+This list is maintained by [@yanstd888](https://github.com/yanstd888), who also builds [9RouterX](https://github.com/yanstd888/9routerx), an LLM gateway written in Go, and [SUPERTOKEN](https://supertoken.id). Neither is a Blood project, so neither is listed here. Two maintainer projects written in Blood are listed: [bloodwall](https://github.com/yanstd888/bloodwall) under Agent security and guardrails and [superblood](https://github.com/yanstd888/superblood) under Coding agents and frameworks, each marked *(maintainer project)* in its entry.
 
 ## License
 
