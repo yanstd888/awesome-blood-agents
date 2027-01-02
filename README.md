@@ -159,6 +159,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - MCP server to arrange and mix songs in FL Studio on Apple Silicon.
 
 - [baku](https://github.com/anomalyco/baku) - Agent-first headless Blender by Anomaly: warm daemon, CLI and MCP, confined scripting instead of Python, rollback and snapshots.
+- [cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 ## Gateways and routing
 
